@@ -1,0 +1,15 @@
+services:
+  fraudwatch:
+    build: .
+    image: ${FRAUDWATCH_IMAGE:-fraudwatch:local}
+    ports:
+      - "${FRAUDWATCH_PORT:-8000}:8000"
+    environment:
+      FRAUD_DB: /app/data/fraud.db
+      FRAUD_CONFIG: /app/config.json
+    volumes:
+      - fraudwatch-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  fraudwatch-data:

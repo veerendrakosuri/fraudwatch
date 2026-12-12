@@ -1,0 +1,8 @@
+{
+  "window_s": 600,
+  "max_tx_in_window": 5,
+  "max_speed_kmh": 900,
+  "max_zscore": 4.0,
+  "min_history": 20,
+  "earth_radius_km": 6371.0
+}
